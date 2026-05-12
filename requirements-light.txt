@@ -1,0 +1,3 @@
+# Lightweight requirements (no heavy ML libraries)
+watchdog==4.0.0
+pillow==10.2.0

@@ -1,0 +1,19 @@
+# Docker Compose setup for FOD Detection System
+
+version: '3.8'
+
+services:
+  fod-inspection:
+    build: .
+    container_name: fod-inspection-system
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    environment:
+      - PYTHONUNBUFFERED=1
+    # For camera access (Linux/Mac)
+    # devices:
+    #   - /dev/video0:/dev/video0
+    # For Windows/Mac Docker Desktop, use:
+    # device_cgroup_rules:
+    #   - 'c *:* rwm'
